@@ -1,27 +1,34 @@
 [
- {
-  "v": "1.7.7",
-  "date": "2026-11-30",
-  "items": [
-   "Le portail s'appelle désormais « MesAppsEPS Prof » (textes de l'application mis à jour)."
-  ]
- },
- {
-  "v": "1.7.6",
-  "date": "2026-11-30",
-  "titre": "Mise à jour du 30 novembre 2026",
-  "items": [
-   "Nouvelle carte « Installer l'appli sur cet appareil » : installation en un geste (Chrome, Edge, Android) ou rappel des étapes sur iPhone / iPad. « Plus tard » la masque 7 jours."
-  ]
- },
- {
-  "v": "1.7.5",
-  "date": "2026-11-26",
-  "titre": "Mise à jour du 26 novembre 2026",
-  "items": [
-   "Cette fenêtre « Nouveautés » s'affiche désormais à chaque mise à jour de l'application.",
-   "Bandeau de bas de page (confidentialité, contact) ajouté.",
-   "Icône d'installation détourée (fond transparent)."
-  ]
- }
+  {
+    "v": "1.7.10",
+    "date": "2026-12-06",
+    "items": [
+      "Nouveau bandeau en haut de l'écran : « Retour vers MesAppsEPS Prof » et « 👥 Import des élèves depuis MesAppsEPS »."
+    ]
+  },
+  {
+    "v": "1.7.7",
+    "date": "2026-11-30",
+    "items": [
+      "Le portail s'appelle désormais « MesAppsEPS Prof » (textes de l'application mis à jour)."
+    ]
+  },
+  {
+    "v": "1.7.6",
+    "date": "2026-11-30",
+    "titre": "Mise à jour du 30 novembre 2026",
+    "items": [
+      "Nouvelle carte « Installer l'appli sur cet appareil » : installation en un geste (Chrome, Edge, Android) ou rappel des étapes sur iPhone / iPad. « Plus tard » la masque 7 jours."
+    ]
+  },
+  {
+    "v": "1.7.5",
+    "date": "2026-11-26",
+    "titre": "Mise à jour du 26 novembre 2026",
+    "items": [
+      "Cette fenêtre « Nouveautés » s'affiche désormais à chaque mise à jour de l'application.",
+      "Bandeau de bas de page (confidentialité, contact) ajouté.",
+      "Icône d'installation détourée (fond transparent)."
+    ]
+  }
 ]
